@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "source": "live",
   "sets": [
     {
@@ -308,7 +308,7 @@
         {
           "site": "Bricks Verhuur",
           "price": 10.0,
-          "status": "uitverhuurd",
+          "status": "beschikbaar",
           "availableFrom": null,
           "note": "+ €29,50/jr lidmaatschap · + €14,50 verzending"
         },
@@ -343,8 +343,8 @@
       ],
       "demand": {
         "carrying": 6,
-        "unavailable": 2,
-        "score": 72,
+        "unavailable": 1,
+        "score": 63,
         "label": "Hoog"
       },
       "found": 6,
