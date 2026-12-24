@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "source": "live",
   "sets": [
     {
@@ -601,7 +601,7 @@
         {
           "site": "Bergh Bricks",
           "price": 15.0,
-          "status": "uitverhuurd",
+          "status": "onbekend",
           "availableFrom": null,
           "note": "+ verzending (?)"
         },
@@ -622,8 +622,8 @@
       ],
       "demand": {
         "carrying": 5,
-        "unavailable": 3,
-        "score": 78,
+        "unavailable": 2,
+        "score": 67,
         "label": "Hoog"
       },
       "found": 5,
